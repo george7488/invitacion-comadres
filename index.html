@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Día de Comadres 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .invitation-container {
+            background: white;
+            max-width: 900px;
+            width: 100%;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            position: relative;
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #DC2626 0%, #EF4444 50%, #F59E0B 100%);
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .confetti-animation {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle, #FFD700 2px, transparent 2px),
+                radial-gradient(circle, #FF1493 2px, transparent 2px),
+                radial-gradient(circle, #00CED1 2px, transparent 2px);
+            background-size: 50px 50px, 80px 80px, 60px 60px;
+            background-position: 0 0, 20px 20px, 40px 40px;
+            opacity: 0.3;
+            animation: confettiFloat 20s linear infinite;
+        }
+
+        @keyframes confettiFloat {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(100px); }
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .main-title {
+            color: white;
+            font-size: 3em;
+            font-weight: bold;
+            text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.5);
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #FEF3C7;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        .emoji-line {
+            font-size: 2.5em;
+            margin-top: 15px;
+        }
+
+        .content-section {
+            padding: 30px 40px;
+        }
+
+        .special-message {
+            background: linear-gradient(135deg, #FFE5F1 0%, #E8F5FF 100%);
+            padding: 20px;
+            border-radius: 15px;
+            border: 3px dashed #DC2626;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .special-message strong {
+            color: #DC2626;
+            font-size: 1.3em;
+        }
+
+        .comadres-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .comadre-card {
+            background: linear-gradient(135deg, #EC4899 0%, #9B59B6 100%);
+            color: white;
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            font-size: 1.2em;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .comadre-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .event-details {
+            background: linear-gradient(135deg, #7C3AED 0%, #3B82F6 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 25px 0;
+        }
+
+        .detail-row {
+            display: flex;
+            align-items: center;
+            margin: 12px 0;
+            font-size: 1.1em;
+        }
+
+        .detail-icon {
+            font-size: 1.5em;
+            margin-right: 12px;
+            min-width: 35px;
+        }
+
+        .activities-section {
+            background: linear-gradient(135deg, #FFF9E6 0%, #FFE5F1 100%);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 25px 0;
+        }
+
+        .activities-title {
+            color: #DC2626;
+            font-size: 1.5em;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .activities-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .activity-item {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+        }
+
+        .activity-icon {
+            font-size: 2em;
+            margin-right: 12px;
+        }
+
+        .dress-code {
+            background: linear-gradient(135deg, #0891B2 0%, #06B6D4 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 25px 0;
+        }
+
+        .dress-code h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .footer-message {
+            text-align: center;
+            padding: 30px 20px 20px;
+            background: linear-gradient(135deg, #020617 0%, #1e293b 100%);
+            color: white;
+        }
+
+        .footer-message h2 {
+            color: #F472B6;
+            font-size: 2em;
+            margin-bottom: 15px;
+        }
+
+        .footer-message p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin: 10px 0;
+        }
+
+        .highlight-text {
+            color: #FCD34D;
+            font-weight: bold;
+        }
+
+        .print-button {
+            background: linear-gradient(135deg, #DC2626, #EC4899);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            margin: 20px auto;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .print-button:hover {
+            transform: scale(1.05);
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .print-button, .video-section {
+                display: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .main-title {
+                font-size: 2em;
+            }
+            .activities-grid {
+                grid-template-columns: 1fr;
+            }
+            .comadres-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="invitation-container">
+        <!-- Header -->
+        <div class="header-banner">
+            <div class="confetti-animation"></div>
+            <div class="header-content">
+                <h1 class="main-title">🎉 QUERIDAS COMADRES CHICHISABROSAS 🎉</h1>
+                <p class="subtitle">CELEBRACIÓN 2026</p>
+                <div class="emoji-line">🎭 🍹 💃 🎊</div>
+            </div>
+        </div>
+
+        <!-- Content -->
+        <div class="content-section">
+            <!-- Special Message -->
+            <div class="special-message">
+                <p style="margin-top: 10px; color: #333; font-size: 1.2em;">
+                    Quedan cordialmente invitadas nuestras
+                    <strong style="color: #DC2626;">7 COMADRES ESTRELLA</strong> a la celebración de <strong style="color: #DC2626;">COMADRES</strong>
+                </p>
+            </div>
+
+            <!-- Comadres Grid -->
+            <div class="comadres-grid">
+                <div class="comadre-card">👑 PAOLA 👑</div>
+                <div class="comadre-card">👑 GABY 👑</div>
+                <div class="comadre-card">👑 KHARLY 👑</div>
+                <div class="comadre-card">👑 LOLA 👑</div>
+                <div class="comadre-card">👑 KEYLA 👑</div>
+                <div class="comadre-card">👑 CLAUDIA 👑</div>
+                <div class="comadre-card">👑 MABEL 👑</div>
+            </div>
+
+            <!-- Event Details -->
+            <div class="event-details">
+                <div class="detail-row">
+                    <span class="detail-icon">📅</span>
+                    <strong>Miércoles 12 de Febrero 2026 - DÍA DE COMADRES</strong>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-icon">⏰</span>
+                    <strong>Hora: [A confirmar]</strong>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-icon">📍</span>
+                    <strong>Lugar: Ex Comedor</strong>
+                </div>
+            </div>
+
+            <!-- Activities -->
+            <div class="activities-section">
+                <div class="activities-title">🎯 PROGRAMA DE ACTIVIDADES</div>
+                <div class="activities-grid">
+                    <div class="activity-item">
+                        <span class="activity-icon">🎮</span>
+                        <div>
+                            <strong>Juegos locos</strong><br>
+                            <small>¡Con premios!</small>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <span class="activity-icon">💃</span>
+                        <div>
+                            <strong>Baile y música</strong><br>
+                            <small>De carnavales</small>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <span class="activity-icon">🍹</span>
+                        <div>
+                            <strong>Bebidas variadas</strong><br>
+                            <small>Con y sin alcohol</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dress Code -->
+            <div class="dress-code">
+                <h3>👗 DRESS CODE 👗</h3>
+                <p style="font-size: 1.2em; margin: 10px 0;">Ropa cómoda y lista para bailar 💃</p>
+                <p><strong>IMPORTANTE:</strong> Traer buen humor y energía</p>
+                <p><strong>PROHIBIDO:</strong> Hablar de trabajo ¡Es día de diversión! 😂</p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer-message">
+            <h2>¡NO FALTES! 💖</h2>
+            <p>Esta invitación fue preparada con mucho cariño<br>por tus compañeros de trabajo</p>
+            <p class="highlight-text" style="font-size: 1.3em; margin-top: 15px;">
+                ¡ESPERAMOS A LAS 7 COMADRES MÁS DIVERTIDAS! 🎊
+            </p>
+            <p style="color: #cbd5e1; margin-top: 10px;">
+                Porque ustedes hacen que trabajar aquí sea más alegre 💕
+            </p>
+        </div>
+
+        <button class="print-button" onclick="window.print()">
+            🖨️ Imprimir Invitación
+        </button>
+
+        <!-- Video Section -->
+        <div class="video-section" style="padding: 30px 40px; background: linear-gradient(135deg, #FFE5F1 0%, #E8F5FF 100%); border-top: 3px dashed #DC2626;">
+            <h3 style="text-align: center; color: #DC2626; font-size: 1.5em; margin-bottom: 20px;">🎵 Música para la Celebración 🎵</h3>
+            <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                <iframe 
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                    src="https://www.youtube.com/embed/sqGQ1TkpaGY?autoplay=1&mute=1&loop=1&playlist=sqGQ1TkpaGY&rel=0" 
+                    title="Video de celebración" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    allowfullscreen 
+                    referrerpolicy="strict-origin-when-cross-origin">
+                </iframe>
+            </div>
+            <p style="text-align: center; color: #666; margin-top: 15px; font-size: 0.9em;">¡Ponte en ambiente con esta canción! 🎶💃</p>
+        </div>
+    </div>
+</body>
+</html>
+
